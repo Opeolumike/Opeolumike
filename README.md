@@ -12,7 +12,7 @@ Geospatial engineer in Exeter, United Kingdom, working on GIS, drone survey and 
 | [UK Precision GridShift](https://github.com/Opeolumike/UK-Precision-GridShift) | Open-source software that moves drone orthomosaics, DSMs and LAS point clouds to British National Grid using OSTN15 and OSGM15, with accuracy reports. | Python |
 | [The Climate Cost of Urban Sprawl](https://github.com/Opeolumike/The-Climate-Cost-of-Urban-Sprawl) | Measured new development and land surface temperature change in the Exeter to Cranbrook corridor with Sentinel-2, Dynamic World, LiDAR and Landsat. Data archived on [Zenodo](https://doi.org/10.5281/zenodo.25633112). | Python, Google Earth Engine |
 | [Site Suitability Analysis](https://github.com/Opeolumike/Site-Suitability-Analysis) | Screens land in Exeter for sustainable housing by walking access to services, excluding flood zones and steep slopes, with an interactive web app. | R, Shiny |
-| [Large Wood Debris Mitigation](https://github.com/Opeolumike/Large-Wood-Debris-Mitigation) | Simulation of upstream debris-retention designs to reduce large wood blockages at river crossings on the River Torridge in Devon. | |
+| [Large Wood Debris Mitigation](https://github.com/Opeolumike/Large-Wood-Debris-Mitigation) | Simulation of upstream debris-retention designs to reduce large wood blockages at river crossings on the River Torridge in Devon. | R, Shiny |
 
 Also: [GCP Planner](https://gcpplanner.com), a free web tool that plans ground control and checkpoint layouts for drone surveys.
 
