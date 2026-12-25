@@ -6,7 +6,7 @@ Geospatial engineer in Exeter, United Kingdom, working on GIS, drone survey and 
 
 ## Selected work
 
-| Project | What it does | Tools |
+| Project | About | Tools |
 |---|---|---|
 | [Rail Station Effects on Property Values](https://github.com/Opeolumike/Rail-Station-Effects-on-Property-Values) | Quasi-experimental study of whether new rail stations at Okehampton and Marsh Barton changed nearby property values in Devon. No detectable effect was found. Data archived on [Zenodo](https://doi.org/10.5281/zenodo.24544649) (access on request). | Python |
 | [UK Precision GridShift](https://github.com/Opeolumike/UK-Precision-GridShift) | Open-source software that reprojects drone orthomosaics, DSMs, DTMs and LAS point clouds from WGS84 UTM Zone 30N to British National Grid using the OSTN15 and OSGM15 transformation grids, with accuracy reports. | Python |
