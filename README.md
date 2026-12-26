@@ -14,7 +14,7 @@ Geospatial engineer based in the United Kingdom. I use GIS and spatial data for 
 | [Site Suitability Analysis](https://github.com/Opeolumike/Site-Suitability-Analysis) | Screened land in Exeter for sustainable housing developments by walking access to services, excluding flood zones and steep slopes, with an interactive web app. | R, Shiny |
 | [Dartmoor Land Management Plan](https://github.com/Opeolumike/Dartmoor-Land-Management-Plan) | Restoring moorland dominated by purple moor-grass on Dartmoor. The seasonal change in Sentinel-2 NDVI shows where the grass dominates, to target a ten-year management plan. | Python, Google Earth Engine |
 | [Detecting Harmful Algal Blooms in Lough Neagh](https://github.com/Opeolumike/Detecting-harmful-algal-blooms-in-Lough-Neagh) | Quarterly Sentinel-2 NDVI and ABDI time series (2020 to 2024) in Google Earth Engine. The rise in both indices in July to September 2023 matches the timing of the severe 2023 bloom in Lough Neagh, Northern Ireland. | JavaScript, Google Earth Engine |
-| [Large Wood Debris Mitigation](https://github.com/Opeolumike/Large-Wood-Debris-Mitigation) | Mapped large wood along the River Torridge in Devon, identified bridges at risk from wood carried downstream in floods, and proposed wood catchers upstream, with an interactive web app. | R, Shiny |
+| [Large Wood on the River Torridge](https://github.com/Opeolumike/Large-Wood-Debris-Mitigation) | Mapped large wood along the River Torridge in Devon, identified bridges at risk from wood carried downstream in floods, and proposed wood catchers upstream, with an interactive web app. | R, Shiny |
 
 Also: [GCP Planner](https://gcpplanner.com), a free web tool that plans ground control and checkpoint layouts for drone surveys.
 
